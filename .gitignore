@@ -1,0 +1,10 @@
+# Obsidian — estado local de la UI (no compartir entre máquinas)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Papelera de Obsidian
+.trash/
+
+# macOS
+.DS_Store
